@@ -1,0 +1,6 @@
+{
+  "name": "PlanEvent",
+  "description": "A modern event planner dashboard for managing projects, invoices, and planning various events with a sleek dark-mode UI.",
+  "requestFramePermissions": [],
+  "majorCapabilities": []
+}
